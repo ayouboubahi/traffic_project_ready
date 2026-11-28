@@ -1,0 +1,2 @@
+current_vehicles,cars,motorcycles,buses,trucks,unique_vehicles,unique_by_class,line_crossings,crossings_by_class,avg_vehicles_per_frame,peak_vehicles_in_frame,duration_s,frames_processed,fps,annotated_video,frame_csv
+2,2,0,0,0,179,"{""cars"": 165, ""motorcycles"": 0, ""buses"": 10, ""trucks"": 4}",72,"{""cars"": 68, ""motorcycles"": 0, ""buses"": 4, ""trucks"": 0}",2.15,8,28.53,1710,59.94,outputs\15781310_1920_1080_60fps_raw.mp4,outputs\15781310_1920_1080_60fps_frame_counts.csv
